@@ -21,13 +21,15 @@ There is also no way to sort .pbo -s into sub-folders in a mod, but config.cpp -
 
 `modFolder\addons\addonFolder\stringtable.xml`<sup>[*](https://community.bistudio.com/wiki/Stringtable.xml)</sup> is an optional file, that contain versions of text, for different languages that can be selected in-game . The Key IDs have to start with "str_" to work correctly . In configs, you need to use `$<<key_id>>`, it will be replaced with the text from stringtable, in scripts -- `<<key_id>>` the same as a variable .
 
-Since Arma 2 OA, optional `modFolder\mod.cpp`<sup>[*](https://community.bistudio.com/wiki/Mod.cpp/bin_File_Format)</sup> allow you to define `CfgMods` class so it would be processed every time when you load the modFolder, regardless of contained addonFolder-s (you can define it from other locations too) .
-
+```
+<<WIP>>
+Since Arma 2 OA, optional `modFolder\mod.cpp`<sup>[*](https://community.bistudio.com/wiki/Mod.cpp/bin_File_Format)</sup> allow you to define optional class of `CfgMods` so it would be processed every time when you load the modFolder, regardless of contained addonFolder-s (you can define these classes from other locations too) .
+```
 ### Loading code with a Mission
 
 After creating a Mission in an [|in-game] editor, you can find it at "`%userprofile%\Documents\Arma 3\`".. or "`%userprofile%\Documents\Arma 3 - Other Profiles\`".. . Some files in the mission's folder are automatically loaded : [Scripts](https://community.bistudio.com/wiki/Event_Scripts#init.sqf) and [MissionConfig](https://community.bistudio.com/wiki/Description.ext) .
 
-MissionConfig allow you to define a lot of what you can with the [d]config, including interfaces, items and so on .
+missionConfigfile allow you to define a lot of what you can with the configfile, including interfaces, items and so on .
 
 ### Packing, Signing and Publishing
 
