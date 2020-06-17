@@ -18,10 +18,8 @@
 
 `modFolder\addons\addonFolder\stringtable.xml`<sup>[*](https://community.bistudio.com/wiki/Stringtable.xml)</sup> is an optional file, that contain versions of text, for different languages that can be selected in-game . The Key IDs have to start with "str_" to work correctly . In configs, you need to use `$<<key_id>>`, it will be replaced with the text from stringtable, in scripts -- `<<key_id>>` the same as a variable .
 
-```
-<<WIP>>
-Since Arma 2 OA, optional `modFolder\mod.cpp`<sup>[*](https://community.bistudio.com/wiki/Mod.cpp/bin_File_Format)</sup> allow you to define optional class of `CfgMods` so it would be processed every time when you load the modFolder, regardless of contained addonFolder-s (you can define these classes from other locations too) .
-```
+Since Arma 2 OA, optional `modFolder\mod.cpp`<sup>[*](https://community.bistudio.com/wiki/Mod.cpp/bin_File_Format)</sup> allow you to define the Mod item's appearance, in Arma 1.98 you don't seem to be able to do so other-way .
+
 ### Loading Addons
 
 The game checks some locations for folders with "addons" name, and load Addons from these folders . These locations are preset (default/vanilla addons/content) or added with `-mod=<<path>><<|";"[path] ..>>` Startup Parameter<sup>[*](https://community.bistudio.com/wiki/Category:Startup_Parameters)</sup> .
