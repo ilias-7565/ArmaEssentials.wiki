@@ -1,3 +1,29 @@
+## Files
+
+### Paths
+
+`folder\folder\file.txt` means from the active directory, it can be the one that contain the processed file, game's .exe, or other .
+
+`.\.\folder\folder\file.txt` means 2 steps back in the folder tree, from the active directory .
+
+`\folder\folder\file.txt` means the game directory with the .exe file .
+
+`\A3` means virtual folder with all the Addons in the game's default "Addons" folders .
+
+### Mod files
+
+`modFolder\addons\addonFolder\config.cpp`<sup>[*](https://community.bistudio.com/wiki/Config.cpp/bin_File_Format)</sup> is the initial Addon's file, everything that your Addon will implement, will be loaded through it . It require a class of CfgPatches defined, otherwise it will be ignored .
+
+`modFolder\addons\addonFolder\$PBOPREFIX$`<sup>[*](https://community.bistudio.com/wiki/PBOPREFIX)</sup> allow you to define a string as a path to the addonFolder . It allow you to rename the addonFolder, without editing the paths in code .
+
+`modFolder\addons\addonFolder\stringtable.xml`<sup>[*](https://community.bistudio.com/wiki/Stringtable.xml)</sup> is an optional file, that contain versions of text, for different languages that can be selected in-game . The Key IDs have to start with "str_" to work correctly . In configs, you need to use `$<<key_id>>`, it will be replaced with the text from stringtable, in scripts -- `<<key_id>>` the same as a variable .
+
+```
+<<WIP>>
+Since Arma 2 OA, optional `modFolder\mod.cpp`<sup>[*](https://community.bistudio.com/wiki/Mod.cpp/bin_File_Format)</sup> allow you to define optional class of `CfgMods` so it would be processed every time when you load the modFolder, regardless of contained addonFolder-s (you can define these classes from other locations too) .
+```
+### Loading Addons
+
 The game checks some locations for folders with "addons" name, and load Addons from these folders . These locations are preset (default/vanilla addons/content) or added with `-mod=<<path>><<|";"[path] ..>>` Startup Parameter<sup>[*](https://community.bistudio.com/wiki/Category:Startup_Parameters)</sup> .
 
 The `-mod` accept Absolute paths, and ones Relative to the `.exe` file .
@@ -13,19 +39,7 @@ For the Addon to be loaded, you need to pack it into `.pbo`: see "**Packing, Sig
 All .pbo -s are loaded before any config is read, so you can't manage .pbo -s by config files .  
 There is also no way to sort .pbo -s into sub-folders in a mod, but config.cpp -s in sub-folders of an Addon are processed and treated as separate Addons .
 
-### Mod files
-
-`modFolder\addons\addonFolder\config.cpp`<sup>[*](https://community.bistudio.com/wiki/Config.cpp/bin_File_Format)</sup> is the initial Addon's file, everything that your Addon will implement, will be loaded through it . It require a class of CfgPatches defined, otherwise it will be ignored .
-
-`modFolder\addons\addonFolder\$PBOPREFIX$`<sup>[*](https://community.bistudio.com/wiki/PBOPREFIX)</sup> allow you to define a string as a path to the addonFolder . It allow you to rename the addonFolder, without editing the paths in code .
-
-`modFolder\addons\addonFolder\stringtable.xml`<sup>[*](https://community.bistudio.com/wiki/Stringtable.xml)</sup> is an optional file, that contain versions of text, for different languages that can be selected in-game . The Key IDs have to start with "str_" to work correctly . In configs, you need to use `$<<key_id>>`, it will be replaced with the text from stringtable, in scripts -- `<<key_id>>` the same as a variable .
-
-```
-<<WIP>>
-Since Arma 2 OA, optional `modFolder\mod.cpp`<sup>[*](https://community.bistudio.com/wiki/Mod.cpp/bin_File_Format)</sup> allow you to define optional class of `CfgMods` so it would be processed every time when you load the modFolder, regardless of contained addonFolder-s (you can define these classes from other locations too) .
-```
-### Loading code with a Mission
+### Loading changes with a Mission
 
 After creating a Mission in an [|in-game] editor, you can find it at "`%userprofile%\Documents\Arma 3\`".. or "`%userprofile%\Documents\Arma 3 - Other Profiles\`".. . Some files in the mission's folder are automatically loaded : [Scripts](https://community.bistudio.com/wiki/Event_Scripts#init.sqf) and [MissionConfig](https://community.bistudio.com/wiki/Description.ext) .
 
