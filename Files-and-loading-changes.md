@@ -14,7 +14,7 @@
 
 `modFolder\addons\addonFolder\config.cpp`<sup>[*](https://community.bistudio.com/wiki/Config.cpp/bin_File_Format)</sup> is the initial Addon's file, everything that your Addon will implement, will be loaded through it . It require a class of CfgPatches defined, otherwise it will be ignored .
 
-`modFolder\addons\addonFolder\$PBOPREFIX$`<sup>[*](https://community.bistudio.com/wiki/PBOPREFIX)</sup> allow you to define a string as a path to the addonFolder . It allow you to rename the addonFolder, without editing the paths in code .
+`modFolder\addons\addonFolder\$prefix$`<sup>[*](https://community.bistudio.com/wiki/PBOPREFIX)</sup> allow you to define a string as a path to the addonFolder . It allow you to rename the addonFolder, without editing the paths in code .
 
 `modFolder\addons\addonFolder\stringtable.xml`<sup>[*](https://community.bistudio.com/wiki/Stringtable.xml)</sup> is an optional file, that contain versions of text, for different languages that can be selected in-game . The Key IDs have to start with "str_" to work correctly . In configs, you need to use `$<<key_id>>`, it will be replaced with the text from stringtable, in scripts -- `<<key_id>>` the same as a variable .
 
