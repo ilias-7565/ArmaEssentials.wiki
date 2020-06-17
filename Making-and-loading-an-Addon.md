@@ -8,7 +8,7 @@ For example, in `Properties\Target` field of a Shortcut file :
 ```
 will lead to "`D:\<<1>>\Arma 3\modFolder_1`" , "`D:\<<1>>\Arma 3\folder_1\modFolder_2`" and `D:\modFolder_3` .
 
-For the Addon to be loaded, you need to use `-filePatching` Startup Parameter, or pack it into `.pbo`: see "**Packing, Signing and Publishing**" .
+For the Addon to be loaded, you need to pack it into `.pbo`: see "**Packing, Signing and Publishing**";, or use `-filePatching` Startup Parameter .
 
 ### Mod files
 
@@ -22,7 +22,7 @@ Since Arma 2 OA, optional `modFolder\mod.cpp`<sup>[*](https://community.bistudio
 
 After creating a Mission in an [|in-game] editor, you can find it at "`%userprofile%\Documents\Arma 3\`".. or "`%userprofile%\Documents\Arma 3 - Other Profiles\`".. . Some files in the mission's folder are automatically loaded : [Scripts](https://community.bistudio.com/wiki/Event_Scripts#init.sqf) and [MissionConfig](https://community.bistudio.com/wiki/Description.ext) .
 
-MissionConfig allow you to define alot of what you can with the [d]config, including interfaces, items and so on .
+MissionConfig allow you to define a lot of what you can with the [d]config, including interfaces, items and so on .
 
 ### Packing, Signing and Publishing
 
