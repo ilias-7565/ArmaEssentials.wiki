@@ -10,6 +10,9 @@ will lead to "`D:\<<1>>\Arma 3\modFolder_1`" , "`D:\<<1>>\Arma 3\folder_1\modFol
 
 For the Addon to be loaded, you need to pack it into `.pbo`: see "**Packing, Signing and Publishing**";, or use `-filePatching` Startup Parameter .
 
+All .pbo -s are loaded before any config is read, so you can't manage .pbo -s with config files .  
+There is also no way to sort .pbo -s into sub-folders in a mod .
+
 ### Mod files
 
 `modFolder\addons\addonFolder\config.cpp`<sup>[*](https://community.bistudio.com/wiki/Config.cpp/bin_File_Format)</sup> is the initial Addon's file, everything that your Addon will implement, will be loaded through it .
