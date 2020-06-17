@@ -29,7 +29,7 @@ Since Arma 2 OA, optional `modFolder\mod.cpp`<sup>[*](https://community.bistudio
 
 After creating a Mission in an [|in-game] editor, you can find it at "`%userprofile%\Documents\Arma 3\`".. or "`%userprofile%\Documents\Arma 3 - Other Profiles\`".. . Some files in the mission's folder are automatically loaded : [Scripts](https://community.bistudio.com/wiki/Event_Scripts#init.sqf) and [MissionConfig](https://community.bistudio.com/wiki/Description.ext) .
 
-missionConfigfile allow you to define a lot of what you can with the configfile, including interfaces, items and so on .
+The missionConfigfile allow you to define a lot of what you can with the configfile, including interfaces, items and so on .
 
 ### Packing, Signing and Publishing
 
