@@ -2,13 +2,13 @@
 
 ### Paths
 
-`<<path>>` means from the active directory, it can be the one that contain the processed file, game's .exe, or other .
+`folder\file.txt` means from the active directory, it can be the one that contain the processed file, game's .exe, or other .
 
-`.\.\<<path>>` means 2 steps back in the folder tree, from the active directory .
+`.\.\folder\file.txt` means 2 steps back in the folder tree, from the active directory .
 
-`\<<path>>` means from the game directory with the .exe file .
+`\folder\file.txt` means from the game directory with the .exe file .
 
-`\A3<<path>>` means from virtual folder with all the Addons in the game's default "Addons" folders .
+`\A3\folder\file.txt` means from virtual folder with all the Addons in the game's default "Addons" folders .
 
 ### Mod files
 
