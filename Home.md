@@ -10,3 +10,5 @@ To download a copy of this wiki, you'll need a git client, for example [GitHub D
 Unless stated otherwise, this all is tested on Arma 3, the most of it should apply to DayZ and Arma 2 :
 
 * [[Making and loading an Addon]]
+
+* [[Arma Configs or .cpp]]
