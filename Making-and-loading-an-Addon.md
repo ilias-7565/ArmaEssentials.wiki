@@ -11,13 +11,15 @@ will lead to "`D:\<<1>>\Arma 3\modFolder_1`" , "`D:\<<1>>\Arma 3\folder_1\modFol
 For the Addon to be loaded, you need to pack it into `.pbo`: see "**Packing, Signing and Publishing**";, or use `-filePatching` Startup Parameter .
 
 All .pbo -s are loaded before any config is read, so you can't manage .pbo -s by config files .  
-There is also no way to sort .pbo -s into sub-folders in a mod, but config.cpp -s in sub-folders of an Addon are processed, and treated as separate Addons .
+There is also no way to sort .pbo -s into sub-folders in a mod, but config.cpp -s in sub-folders of an Addon are processed and treated as separate Addons .
 
 ### Mod files
 
-`modFolder\addons\addonFolder\config.cpp`<sup>[*](https://community.bistudio.com/wiki/Config.cpp/bin_File_Format)</sup> is the initial Addon's file, everything that your Addon will implement, will be loaded through it .
+`modFolder\addons\addonFolder\config.cpp`<sup>[*](https://community.bistudio.com/wiki/Config.cpp/bin_File_Format)</sup> is the initial Addon's file, everything that your Addon will implement, will be loaded through it . It require a class of CfgPatches defined, otherwise it will be ignored .
 
 `modFolder\addons\addonFolder\$PBOPREFIX$`<sup>[*](https://community.bistudio.com/wiki/PBOPREFIX)</sup> allow you to define a string as a path to the addonFolder . It allow you to rename the addonFolder, without editing the paths in code .
+
+`modFolder\addons\addonFolder\stringtable.xml`<sup>[*](https://community.bistudio.com/wiki/Stringtable.xml)</sup> is an optional file, that contain versions of text, for different languages that can be selected in-game .
 
 Since Arma 2 OA, optional `modFolder\mod.cpp`<sup>[*](https://community.bistudio.com/wiki/Mod.cpp/bin_File_Format)</sup> allow you to define `CfgMods` class so it would be processed every time when you load the modFolder, regardless of contained addonFolder-s (you can define it from other locations too) .
 
