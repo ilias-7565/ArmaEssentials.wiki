@@ -18,7 +18,7 @@
 
 `modFolder\addons\addonFolder\stringtable.xml`<sup>[*](https://community.bistudio.com/wiki/Stringtable.xml)</sup> is an optional file, that contain versions of text, for different languages that can be selected in-game . The Key IDs have to start with "str_" to work correctly . In configs, you need to use `$<<key_id>>`, it will be replaced with the text from stringtable, in scripts -- `<<key_id>>` the same as a variable .
 
-Since Arma 2 OA, optional `modFolder\mod.cpp`<sup>[*](https://community.bistudio.com/wiki/Mod.cpp/bin_File_Format)</sup> allow you to define the Mod item's appearance, in Arma 1.98 you don't seem to be able to do so other-way .
+Since Arma 2 OA, optional `modFolder\mod.cpp`<sup>[*](https://community.bistudio.com/wiki/Mod.cpp/bin_File_Format)</sup> allow you to define the Mod item's appearance, in Arma 1.98 you don't seem to be able to customize such items other-way .
 
 ### Loading Addons
 
