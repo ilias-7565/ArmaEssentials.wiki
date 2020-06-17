@@ -11,7 +11,7 @@ will lead to "`D:\<<1>>\Arma 3\modFolder_1`" , "`D:\<<1>>\Arma 3\folder_1\modFol
 For the Addon to be loaded, you need to pack it into `.pbo`: see "**Packing, Signing and Publishing**";, or use `-filePatching` Startup Parameter .
 
 All .pbo -s are loaded before any config is read, so you can't manage .pbo -s by config files .  
-There is also no way to sort .pbo -s into sub-folders in a mod, but config.cpp -s in sub-folders of an Addon are processed, and treated as separate Addons.
+There is also no way to sort .pbo -s into sub-folders in a mod, but config.cpp -s in sub-folders of an Addon are processed, and treated as separate Addons .
 
 ### Mod files
 
