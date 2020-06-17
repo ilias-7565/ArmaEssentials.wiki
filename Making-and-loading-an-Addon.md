@@ -16,7 +16,7 @@ For the Addon to be loaded, you need to use `-filePatching` Startup Parameter, o
 
 `modFolder\addons\addonFolder\$PBOPREFIX$`<sup>[*](https://community.bistudio.com/wiki/PBOPREFIX)</sup> allow you to define a string as a path to the addonFolder . It allow you to rename the addonFolder, without editing the paths in code .
 
-Since Arma 2 OA, optional `modFolder\mod.cpp`<sup>[*](https://community.bistudio.com/wiki/Mod.cpp/bin_File_Format)</sup> allow you to define `CfgMods` class so it would be processed every time when you load the modFolder, regardless of contained addonFolder-s (you can define these classes from other locations too) .
+Since Arma 2 OA, optional `modFolder\mod.cpp`<sup>[*](https://community.bistudio.com/wiki/Mod.cpp/bin_File_Format)</sup> allow you to define `CfgMods` class so it would be processed every time when you load the modFolder, regardless of contained addonFolder-s (you can define it from other locations too) .
 
 ### Loading code with a Mission
 
