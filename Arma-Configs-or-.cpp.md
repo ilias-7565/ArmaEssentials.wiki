@@ -5,6 +5,6 @@ Arma Configs are written in it's C++ -alike language for it's PreProcessor/Confi
 `#define <<variableName>> <<string>>` creates a variable, which's name will be replaced with the value, in the following code .
 
 `#include <<pathToFile>>` adds the whole content of the file as if it would be on the next line .  
-The path is **relative to location of the file that contain the command** .
+The relative path is from **active directory at location of the file that contain the command** .
 
 Full [description](https://community.bistudio.com/wiki/PreProcessor_Commands) .
