@@ -1,5 +1,5 @@
 ### Init
-Scripts can be defined as Arma [Functions](https://community.bistudio.com/wiki/CfgFunctions), in cfgFuntions Config class, and called from events or other scripts as variables with these names `<<configTag>>_fnc_<<configName>>`.
+Scripts can be defined as [Arma Functions](https://community.bistudio.com/wiki/CfgFunctions), in cfgFuntions Config class, and called from events or other scripts as variables with these names `<<configTag>>_fnc_<<configName>>`.
 
 They also can be defined and/or called from mission event script files: https://community.bistudio.com/wiki/Event_Scripts;
 
