@@ -11,7 +11,7 @@ Full [description](https://community.bistudio.com/wiki/PreProcessor_Commands) .
 
 ### inheritance
 
-If you more than 1nce use the same inheritance in a class, Arma behaves unexpectedly . For example :
+If you more than 1nce use the same inheritance in a class, within a file, Arma behaves unexpectedly . For example :
 ```
 class t {
     <<..>>
