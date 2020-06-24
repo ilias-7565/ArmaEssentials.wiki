@@ -8,3 +8,23 @@ Arma Configs are written in it's C++ -alike language for it's PreProcessor/Confi
 The relative path is from **location of the file that contain the command** ("active directory") .
 
 Full [description](https://community.bistudio.com/wiki/PreProcessor_Commands) .
+
+### inheritance
+
+If you more than 1nce use the same inheritance in a class, Arma behaves unexpectedly . For example :
+```
+class t {
+    <<..>>
+};
+class t1 {
+    class t2: t {
+        <<..>>
+    };
+};
+class t3: t1 {
+    class t2: t {        //this exact line will only delete everything from t2 ;
+        <<..>>
+    };
+};
+```
+Its not something that you probably would do, but the default and a lot of modded configs in Arma is a complete mess, with non sense and inconsistent inheritances met all the time, so just put attention to that issue .
