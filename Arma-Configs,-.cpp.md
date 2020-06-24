@@ -27,4 +27,4 @@ class t3: t1 {
     };
 };
 ```
-Its not something that you probably would do, but the default and a lot of modded configs in Arma is a complete mess, with non sense and inconsistent inheritances met all the time, so just put attention to that issue .
+Its not something that you probably would do, but the default and a lot of modded configs in Arma is a complete mess, with non sense and inconsistent inheritances met all the time, so just add this to your watching-out list .
