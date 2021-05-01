@@ -9,7 +9,7 @@ The relative path is from **location of the file that contain the command** ("ac
 
 Full [description](https://community.bistudio.com/wiki/PreProcessor_Commands) .
 
-## inheritance
+## Inheritance
 
 If you more than 1nce use the same inheritance in a class, within a file, Arma behaves unexpectedly . For example :
 ```
@@ -27,9 +27,19 @@ class t3: t1 {
     };
 };
 ```
-The same is if instead of defining, you recall/insert the `t1` from 1 of `requiredAddons` by `class t1;` .
 
-Its not something that you probably would do, but the default and a lot of modded configs in Arma is a complete mess, with non sense and inconsistent inheritances met all the time, so just add this to your watching-out list .
+The same is if instead of defining: you recall/insert the `t1` from already result/loaded configs, that is ensured by `requiredAddons` by `class t1;` .
+
+(its not something that you probably would do, but the default and a lot of modded configs in Arma is a complete mess, with non sense and inconsistent inheritances met all the time, so just add this to your watching-out list)
+
+### From other Addon / requiredAddons
+
+```
+class 1__nameOfClass_from_config_of_otherAddon;
+class junk_class: 1__nameOfClass_from_config_of_otherAddon {
+    class nameOfSubClass_from_config_of_otherAddon;
+};
+```
 
 ## Scope [*](https://community.bistudio.com/wiki/CfgVehicles_Config_Reference#scope)
 
