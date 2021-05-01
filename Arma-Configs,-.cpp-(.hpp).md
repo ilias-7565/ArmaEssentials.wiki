@@ -34,6 +34,7 @@ Its not something that you probably would do, but the default and a lot of modde
 ## Scope [*](https://community.bistudio.com/wiki/CfgVehicles_Config_Reference#scope)
 
 `scope = 2;`
+
 Default = 0 .
 
 ### 0 "private"
