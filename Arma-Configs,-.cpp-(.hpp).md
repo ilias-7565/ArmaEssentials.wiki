@@ -28,18 +28,22 @@ class t3: t1 {
 };
 ```
 
-The same is if instead of defining: you recall/insert the `t1` from already result/loaded configs, that is done by `class t1;` and ensured by `requiredAddons` .
+The same is if instead of defining, you recall/insert the `t1`, from other Addon .
 
 (its not something that you probably would do, but the default and a lot of modded configs in Arma is a complete mess, with non sense and inconsistent inheritances met all the time, so just add this to your watching-out list)
 
-### From other Addon / requiredAddons
+### Recall/Insert from other Addon / requiredAddons
+
+To insert already processed/Loaded: Config, from other Addon :
 
 ```
-class 1__nameOfClass_from_config_of_otherAddon;
-class junk_class: 1__nameOfClass_from_config_of_otherAddon {
-    class nameOfSubClass_from_config_of_otherAddon;
+class 1__nameOfClass_from_Configs_from_otherAddon;
+class junk_class: 1__nameOfClass_from_Configs_from_otherAddon {
+    class nameOfSubClass_from_Configs_from_otherAddon;
 };
 ```
+
+The Addons processing order is ensured by `requiredAddons` array config-item.
 
 ## Scope [*](https://community.bistudio.com/wiki/CfgVehicles_Config_Reference#scope)
 
