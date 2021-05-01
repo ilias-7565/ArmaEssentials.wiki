@@ -43,7 +43,7 @@ class name_of_junkClass_1: name_of_class_1 {
 };
 
 class name_of_newClass: name_of_class_1 {
-    class name_of_newSubClass: name_of_subClass_1 {
+    class name_of_subClassToUpdate: name_of_subClass_1 {
         <<..>>
     };
 };
@@ -59,7 +59,7 @@ class name_of_junkClass_1_: name_of_class_1_ {
 class name_of_class_2_;        //A one from configs from other Addon, which is Inherited from [name_of_class_1_]
 
 class name_of_newClass_: name_of_class_2_ {
-    class name_of_newSubClass_: name_of_subClass_1_ {        //Won't work
+    class name_of_subClassToUpdate_: name_of_subClass_1_ {        //Won't work
         <<..>>
     };
 };
