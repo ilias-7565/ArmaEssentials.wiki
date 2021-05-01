@@ -56,7 +56,7 @@ class name_of_class_1_;        //A one from configs from other Addon
 class name_of_junkClass_1_: name_of_class_1_ {
     class name_of_subClass_1_;        //A one from configs from other Addon
 };
-class name_of_class_2_;        //A one from configs from other Addon, which is Inherited from name_of_class_1_ class
+class name_of_class_2_;        //A one from configs from other Addon, which is Inherited from [name_of_class_1_]
 
 class name_of_newClass_: name_of_class_2_ {
     class name_of_newSubClass_: name_of_subClass_1_ {        //Won't work
