@@ -43,7 +43,7 @@ class name_of_junkClass_1: name_of_class_1 {
 };
 
 class name_of_newClass: name_of_class_1 {
-    class name_of_newSubClass: name_of_subClass_1{
+    class name_of_newSubClass: name_of_subClass_1 {
         <<..>>
     };
 };
