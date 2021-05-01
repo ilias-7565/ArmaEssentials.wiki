@@ -34,7 +34,7 @@ The same is if instead of defining, you recall/insert the `t1`, from other Addon
 
 ### Recall/Insert from other Addon / requiredAddons
 
-To insert already processed/Loaded configs from other Addon:
+To insert already processed/"Loaded" configs from other Addon:
 
 ```
 class name_of_class_1;        //A one from configs from other Addon
