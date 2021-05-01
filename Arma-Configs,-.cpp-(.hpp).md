@@ -28,7 +28,7 @@ class t3: t1 {
 };
 ```
 
-The same is if instead of defining: you recall/insert the `t1` from already result/loaded configs, that is ensured by `requiredAddons` by `class t1;` .
+The same is if instead of defining: you recall/insert the `t1` from already result/loaded configs, that is done by `class t1;` and ensured by `requiredAddons` .
 
 (its not something that you probably would do, but the default and a lot of modded configs in Arma is a complete mess, with non sense and inconsistent inheritances met all the time, so just add this to your watching-out list)
 
