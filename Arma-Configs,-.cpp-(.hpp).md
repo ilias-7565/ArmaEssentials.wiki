@@ -32,7 +32,7 @@ The same is if instead of defining, you recall/insert the `t1`, from other Addon
 
 (its not something that you probably would do, but the default and a lot of modded configs in Arma is a complete mess, with non sense and inconsistent inheritances met all the time, so just add this to your watching-out list)
 
-### Recall/Insert from other Addon / requiredAddons
+### Recall/Insert from other Addon / requiredAddons [*](https://community.bistudio.com/wiki/Class_Inheritance#External_base_classes)
 
 To insert already processed/"loaded" configs from other Addon:
 
