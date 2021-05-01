@@ -34,16 +34,22 @@ The same is if instead of defining, you recall/insert the `t1`, from other Addon
 
 ### Recall/Insert from other Addon / requiredAddons
 
-To insert already processed/Loaded: Config, from other Addon :
+To insert already processed/Loaded configs from other Addon:
 
 ```
-class 1__nameOfClass_from_Configs_from_otherAddon;
-class junk_class: 1__nameOfClass_from_Configs_from_otherAddon {
-    class nameOfSubClass_from_Configs_from_otherAddon;
+class 1__nameOfClass_from_configs_from_otherAddon;
+class nameOfJunkClass: 1__nameOfClass_from_configs_from_otherAddon {
+    class 2__nameOfSubClass_from_configs_from_otherAddon;
+};
+
+class name_of_newClass: 1__nameOfClass_from_configs_from_otherAddon {
+    class name_of_newSubClass: 2__nameOfSubClass_from_configs_from_otherAddon {
+        <<..>>
+    };
 };
 ```
 
-The Addons processing order is ensured by `requiredAddons` array config-item.
+The Addons processing order is ensured by `requiredAddons` array configs-item.
 
 ## Scope [*](https://community.bistudio.com/wiki/CfgVehicles_Config_Reference#scope)
 
