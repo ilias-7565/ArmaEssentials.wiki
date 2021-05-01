@@ -37,13 +37,13 @@ The same is if instead of defining, you recall/insert the `t1`, from other Addon
 To insert already processed/Loaded configs from other Addon:
 
 ```
-class 1__nameOfClass_from_configs_from_otherAddon;
-class nameOfJunkClass: 1__nameOfClass_from_configs_from_otherAddon {
-    class 2__nameOfSubClass_from_configs_from_otherAddon;
+class name_of_class_1;        //A one from configs from other Addon
+class name_of_junkClass_1: name_of_class_1 {
+    class name_of_subClass_1;        //A one from configs from other Addon
 };
 
-class name_of_newClass: 1__nameOfClass_from_configs_from_otherAddon {
-    class name_of_newSubClass: 2__nameOfSubClass_from_configs_from_otherAddon {
+class name_of_newClass: name_of_class_1 {
+    class name_of_newSubClass: name_of_subClass_1{
         <<..>>
     };
 };
