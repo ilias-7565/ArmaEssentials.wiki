@@ -11,6 +11,6 @@ Unless stated otherwise, this all is tested on Arma 3, the most of it should app
 
 * [[Files and loading any changes]]
 
-* [[Arma Configs, .cpp]]
+* [[Arma Configs, .cpp/hpp]]
 
 * [[Arma Scripts, .sqf]]
